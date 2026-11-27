@@ -29,7 +29,7 @@ new_account <- function(name, balance = 0, currency = "PHP", number = NA_charact
 }
 
 deposit <- function(obj, amount) UseMethod("deposit")
-deposit.Account <- function(obj, amount) {t
+deposit.Account <- function(obj, amount) {
     obj$balance <- round(obj$balance + amount, 2)
     return(obj)
 }
