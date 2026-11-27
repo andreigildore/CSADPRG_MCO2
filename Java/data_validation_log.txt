@@ -1,0 +1,8 @@
+Data validation log
+Source file: bank_transactions.csv
+Generated: 27/11/2026 09:49:13
+Total data rows read: 9,189
+Rows excluded (not PHP currency): 0
+Rows rejected (errors): 0
+Rows kept for the reports: 9,189
+Errors by type: none
